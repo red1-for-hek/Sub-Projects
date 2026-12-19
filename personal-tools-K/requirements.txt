@@ -1,0 +1,10 @@
+# Core dependencies
+rich>=13.7.0          # Beautiful CLI interface with colors and formatting
+adbutils>=1.2.0      # Python ADB library for device communication
+qrcode>=7.4.2        # QR code generation for wireless pairing
+pillow>=10.1.0       # Image processing (required by qrcode)
+questionary>=2.0.1   # Interactive CLI prompts and menus
+
+# Optional but recommended
+requests>=2.31.0     # For potential future API integrations
+tabulate>=0.9.0      # Beautiful table formatting for device info

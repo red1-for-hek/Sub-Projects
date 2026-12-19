@@ -1,0 +1,89 @@
+MIT License with Ethical Use Restrictions
+
+Copyright (c) 2026 Personal Android Device Manager Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+ADDITIONAL ETHICAL USE REQUIREMENTS:
+
+1. AUTHORIZED USE ONLY: The Software may ONLY be used on computing devices
+   and mobile devices that:
+   a) You legally own, OR
+   b) You have explicit written authorization from the legal owner to access
+      and control.
+
+2. PROHIBITED USES: The Software shall NOT be used for:
+   a) Unauthorized access to any device, system, or network
+   b) Monitoring, surveillance, or tracking of individuals without their
+      explicit knowledge and informed consent
+   c) Any activity that violates applicable local, state, national, or
+      international laws
+   d) Circumventing or bypassing security measures, access controls, or
+      authentication systems
+   e) Any form of stalking, harassment, or invasion of privacy
+
+3. COMPLIANCE: Users must comply with all applicable laws including but not
+   limited to:
+   - Computer Fraud and Abuse Act (CFAA) - United States
+   - Computer Misuse Act - United Kingdom
+   - GDPR privacy requirements - European Union
+   - All applicable wiretapping and electronic surveillance laws
+   - All applicable privacy and data protection legislation
+
+4. EDUCATIONAL PURPOSE: This Software is provided primarily for educational
+   purposes to help users understand Android debugging tools, mobile device
+   management, and security concepts.
+
+5. NO WARRANTY FOR MISUSE: The warranty disclaimer below is VOID if the
+   Software is used in violation of these ethical use requirements.
+
+6. DEVELOPER RESPONSIBILITY: Developers who fork, modify, or extend this
+   Software must maintain these ethical use requirements and may add additional
+   restrictions but may not remove or weaken these requirements.
+
+7. REPORTING OBLIGATION: If you become aware of misuse of this Software,
+   you are encouraged to report it to appropriate authorities and to the
+   project maintainers.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+DISCLAIMER OF LIABILITY FOR MISUSE:
+
+THE AUTHORS AND COPYRIGHT HOLDERS EXPLICITLY DISCLAIM ANY AND ALL LIABILITY
+FOR MISUSE OF THIS SOFTWARE. BY USING THIS SOFTWARE, YOU ACKNOWLEDGE THAT:
+
+1. You are solely responsible for your use of the Software
+2. Unauthorized access to computer systems and devices is illegal
+3. The authors cannot and will not be held responsible for illegal activities
+   conducted using this Software
+4. Use of this Software for illegal purposes is a material breach of this
+   license and terminates your rights under this license immediately
+5. The authors may cooperate with law enforcement investigations involving
+   misuse of this Software
+
+By using, copying, modifying, or distributing this Software, you acknowledge
+that you have read, understood, and agree to be bound by these terms and the
+additional ethical use requirements.
+
+If you do not agree to these terms, you are not authorized to use this Software.
+
+---
+
+Questions about licensing or ethical use?
+Contact the project maintainers or consult with a legal professional.
+
+Last updated: January 2026
