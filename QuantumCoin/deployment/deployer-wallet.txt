@@ -1,5 +1,5 @@
 DEPLOYER WALLET ADDRESS:
-0x985d75e2F62164C19350A31C1C408C9453d45481
+0x985d75e2F*****************************
 
 NETWORK: Sepolia Testnet
 BALANCE: [You'll fill this in after getting faucet ETH]
